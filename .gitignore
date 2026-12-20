@@ -1,0 +1,12 @@
+# Kompajlirani fajlovi
+*.class
+bin/
+out/
+
+# Eclipse
+.metadata/
+.recommenders/
+
+# OS
+.DS_Store
+Thumbs.db
